@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+Dockerfile
+.dockerignore
+uploads
+data.db
+*.log
+node_modules/
+coverage/
+dist/
